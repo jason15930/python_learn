@@ -6,8 +6,9 @@ bool_var=True
 char_var='a'
 #輸出
 print(int_var) #直接輸出
-print(f"int_var = {int_var}") #格式化輸出
-print("str_var = %s" %str_var) #格式化輸出2
+print("str_var = %s" %str_var) #格式化輸出
+print(f"int_var = {int_var}") #格式化輸出2
+print(f'顯示大括號{{}}') #格式化輸出2顯示{}
 #改值
 str_var = 'ABC'
 print(f"str_var = {str_var}")

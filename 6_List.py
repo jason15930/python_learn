@@ -39,6 +39,7 @@ print(f'max(list3) = {max(list3)}') #顯示list元素最大值，只有list內�
 list3.insert(5, 'str') #指定位置新增元素
 print(f'list3.insert(5, \'str\'), list3 = {list3}')
 print(f'list3.index(\'str\') = {list3.index('str')}') #顯示指定元素的位置，若元素不存在會報錯
+print(f'\'str\' in list3 = {'str' in list3}') #顯示指定元素是否存在於list
 print(f'list3.count(\'str\') = {list3.count('str')}') #數指定元素出現的次數，元素不存在就是0次
 list3.pop(5) #移除指定位置元素(沒有指定位置，預設為最後一個元素)，同del list3[5]
 print(f'list3.pop(5), list3 = {list3}')
