@@ -13,13 +13,13 @@ print(f'list2[2:][5] = {list2[2:][5]}') #切片結合index
 print(f'list2[2:][0:5] = {list2[2:][0:5]}') #切片結合切片
 #可以把切片結果當作一個list
 
-list2.append(['a', 'b', 'c'])
+list2.append(['a', 'b', 'c']) #新增單個元素
 print(f'list2.append([\'a\', \'b\', \'c\']), list2 = {list2}')
 
-list2 += ['d', 'e', 'f']
+list2 += ['d', 'e', 'f'] #新增多個元素(將list串接)
 print(f'list2 += [\'d\', \'e\', \'f\'], list2 = {list2}')
 
-del list2[10:]
+del list2[10:] #移除元素(配合取元素或切片)
 print(f'del list2[10:], list2 = {list2}')
 
 print(f'dir(list)= {dir(list)}') #可以取得list能使用的方法，也可以放變數進dir()
@@ -47,9 +47,9 @@ list3.remove(0) #移除指定元素
 print(f'list3.remove(0), list3 = {list3}')
 list3.reverse() #list元素反轉
 print(f'list3.reverse(), list3 = {list3}')
-list3.sort() #排列list元素
+list3.sort() #依序排列list元素
 print(f'list3.sort(), list3 = {list3}')
 list3.extend(['a', 'b']) #從最後一位新增多個元素，同list3 += ['a', 'b']
 print(f'list3.extend([\'a\', \'b\']), list3 = {list3}')
-list3.clear() #清除list內所有元素，不會刪除變數，
+list3.clear() #清除list內所有元素，不會刪除變數
 print(f'list3.clear(), list3 = {list3}')

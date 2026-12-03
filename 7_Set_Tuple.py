@@ -8,6 +8,7 @@ print(f'set2 = {set2}') #字串元素的set每一次執行順序皆不同
 #set 無法取得元素
 #set2[0] 會出現TypeError: 'set' object is not subscriptable
 
+print(f'\'0\' in set2{'0' in set2}') #顯示指定元素是否存在於set
 set2.add('a') #增加元素
 print(f'set2.add(\'a\'), set2 = {set2}')
 print(f'set2.difference({{\'a\', \'b\', \'c\', \'1\', \'2\', \'3\'}}) \
