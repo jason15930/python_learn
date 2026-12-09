@@ -31,3 +31,15 @@ print(f'dict1.items() = {dict1.items()}') #回傳所有元素的鍵與值，以(
 # dict1.clear() #清除所有元素
 
 # print(f'dir(dict) = {dir(dict)}')
+
+dict2 = {1:'one', 2:'two', 3:'three'}
+def mach_name(dict2):
+    match dict2:
+        case 1:
+            print(f'mach 1')
+        case 2:
+            print(f'mach 2')
+        case _:
+            print(f'no mach')
+
+mach_name(2)

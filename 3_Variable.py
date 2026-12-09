@@ -33,3 +33,19 @@ print(f"type(str(bool_var)) : {type(str(bool_var))}")
 print(f"int_var+float_var = {int_var+float_var}") #自動轉型
 print(f"bool_var+int_var = {bool_var+int_var}") #布林自動轉數值，True轉1, False轉0
 print(f"int_var+str_var: TypeError") #數值和字串無法相加
+
+#f-string的格式化
+print(f'{{int_var:d}} = {int_var:d}') #decimal十進位整數，int
+print(f'{{int_var:f}} = {int_var:f}') #float
+print(f'{{str_var:s}} = {str_var:s}') #string
+print(f'{{int_var:b}} = {int_var:b}') #binary二進位表示
+print(f'{{int_var:o}} = {int_var:o}') #octal八進位表示
+print(f'{{int_var:x}} = {int_var:x}') #hexadecimal十六進位表示
+print(f'{{int_var:.2f}} = {int_var:.2f}') #浮點精度
+print(f'{{int_var:6}} = {int_var:7}') #開頭留空，字串不可用
+print(f'{{int_var:06}} = {int_var:07}') #開頭填0
+print(f'{{int_var:06}} = {int_var:<07}') #靠左對齊
+print(f'{{int_var:06}} = {int_var:>07}') #靠右對齊
+print(f'{{int_var:06}} = {int_var:^07}') #至中對齊
+print(f'{{int_var:+}} = {int_var:+}') #顯示正負號
+print(f'{{1111:,}} = {1111:,}') #千分號

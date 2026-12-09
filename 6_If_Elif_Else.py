@@ -20,3 +20,5 @@ if True:
  print('if statment3')
 print('not in if')
 
+if True: print('12') #if 的敘述可以與if放同一行
+         # print('123') #if與敘述放同一行，就無法使用後面的敘述
