@@ -28,6 +28,8 @@ set2.pop() #任意刪除一個元素
 print(f'set2.pop(), set2 = {set2}')
 # print(dir(set))
 print()
+
+
 tuple1 = ('1', 1, {1, 2, 3}, [1, 2, 3])
 print(f'tuple1 = {tuple1}')
 tuple2 = (0, 1, 2, 3, 4, 5, 5, 5, 5)

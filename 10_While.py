@@ -33,8 +33,18 @@ print()
 
 i = 10
 while i:
-    i-=1
+    i-= 1
     if i == 7 or i == 4: continue #不執行下面敘述，繼續迴圈
     if i == 2: break #中斷迴圈
     print(f'{i}',end=' ')
+print()
 
+i = 10
+while i:
+    i -= 1
+    if i == 5:
+        break
+    print(i, end=' ')
+else: #若while迴圈順利執行完畢執行else敘述，途中遇到break而中斷就不會執行else敘述
+    print('done', end='')
+print()
