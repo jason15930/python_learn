@@ -66,5 +66,6 @@ print(f'str1.endswith(\'C\') = {str1.endswith('C')}') #回傳次字串是否以�
 print(f'str1.startswith(\'C\') = {str1.startswith('C')}') #回傳次字串是否以指定字串開始
 print(f'str1.split(\'A\') = {str1.split('A')}') #回傳以指定字串分割字串後的list
 print(f'\'       a     a      \'.strip() = {'       a     a      '.strip()}') #回傳將字串開頭的空白字元移除後的結果
+print(f'\'aa\'.join(\'123\') = {'aa'.join('123')}') #回傳將字串接到每一個集合元素之間的字串
 # print(dir(str))
 

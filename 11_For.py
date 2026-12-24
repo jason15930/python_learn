@@ -30,6 +30,13 @@ for i in {'one':1, 'two':2, 'three':3}: #走訪dict(i會取得dict的key，需�
     print(i, end='\t')
 print()
 
+#用for給list設值
+list1 = [x**2 for x in range(1, 5)] #[運算式 for 變數 in 範圍/集合物件]
+print(f'lsit1 = [x**2 for x in range(1, 5)], list1 = {list1}')
+
+list1 = [x for x in [-1, 2, -3, 4] if x>0] #[運算式 for 變數 in 範圍/集合物件 if 條件]
+print(f'list1 = [x for x in [-1, 2, -3, 4] if x>0], list1 = {list1}')
+
 
 #兩個變數，變數取得相對應的索引資料，資料須符合兩個元素，讓變數能夠對應
 for i, j in 'aA', 'bB', 'cC', 'dD': #字串只能2個字元，一個變數取一個索引

@@ -27,9 +27,12 @@ def function6(): #兩個回傳值
     return 'first return message', 'second return message'
 print(f'Function4 has two return values: {function6()}') #回傳值會以集合元素回傳
 
-
+#module: 在外部.py檔案建立function供其他檔案使用
 import Function_Import #引入外部檔案，外部檔案名稱開頭不可為數字
 Function_Import.function1() #呼叫外部檔案的函式
+
+import Function_Import as my_outside_funtion #給外部檔案取別名
+my_outside_funtion.function1()
 
 from Function_Import import function2, function3 #引入指定的函式，用*可以引入全部
 function2() #被引入的指定的函式可直接呼叫，若有其他同名函式，就會把前面的同名函式回收
@@ -54,6 +57,25 @@ print(f'In main variable1 = {variable1}, variable2 = {variable2}')
 #只有variable2會被函式改值
 
 #*參數與**參數(*arg(argument) / **kwarg(keyword arg))
-def function8(*parameter):
+def function8(*parameter): #*arg:參數會以tuple傳入，可一次傳入多個參數
     print(f'Function8 get parameter: {parameter}')
-function8(1)
+function8(1) #傳入一個參數也會變tuple型態，會顯示(1,)
+function8(1, 2, 3)
+function8(*['a', 'b', 'c']) #參數傳入list要在前面加*，若沒加*會被當作元素看待([1, 2, 3],)
+
+def function9(*parameter1, parameter2): #*arg後面可以再加參數，但不能是*arg
+    print(f'Function9 get parameter: {parameter1} and {parameter2}')
+function9(1, 2, 3, parameter2='aa') #有*arg要傳入參數時，後面要傳入的參數必須含key
+
+def function10(**parameter): #**kwarg:參數會以dict傳入，可一次傳入多個參數
+    print(f'Function10 get parameter: {parameter}')
+function10(a=1, b=2) #傳入參數需要是key=value
+function10(**{'a':11, 'b':22}) #參數傳入dict要在前面加**
+
+def function11(parameter1, **parameter2): #用**kwarg當參數後，後面就不能再加入參數，前面仍然可以有參數
+    print(f'Function11 get parameter: {parameter1} and {parameter2}')
+function11(a='aa', b='bb', parameter1=123, c='cc') #除了參數的key，其他任何key都會算**kwarg的
+
+
+print(f'this file\'s __name__ = {__name__}')
+import Function_Import_name_eq_main

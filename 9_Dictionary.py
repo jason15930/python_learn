@@ -32,13 +32,17 @@ print(f'dict1.items() = {dict1.items()}') #回傳所有元素的鍵與值，以(
 
 # print(f'dir(dict) = {dir(dict)}')
 
+#用dic寫switch-case
 dict2 = {1:'one', 2:'two', 3:'three'}
-def mach_name(dict2):
+if 1 in dict2: #if key in dict
+    print(f'1 is in dict2, value: {dict2[1]}')
+
+def mach_name(dict2): #寫函式
     match dict2:
         case 1:
             print(f'mach 1')
-        case 2:
-            print(f'mach 2')
+        case 2 | 3: #在case裡面不是用邏輯運算子or，而是對比的|
+            print(f'mach 2 or 3')
         case _:
             print(f'no mach')
 
